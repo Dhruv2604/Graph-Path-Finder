@@ -100,4 +100,5 @@ GraphPathFinder/
 ---
 
 ## 👤 Author
-Built as an intermediate Java DSA project.
+  Dhruv Aryaman
+  
